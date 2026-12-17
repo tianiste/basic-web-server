@@ -1,0 +1,2 @@
+# No third-party dependencies: main.py and test.py only use the standard library
+# (http.server, os, subprocess).
